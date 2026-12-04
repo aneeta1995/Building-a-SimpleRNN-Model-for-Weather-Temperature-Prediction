@@ -111,7 +111,6 @@ For the seven-day forecasting exercise, future humidity, wind speed and pressure
 
 ## 5. Model Performance
 
-*To be updated after completing model training and testing.*
 
 | Evaluation Metric | Result |
 |---|---|
